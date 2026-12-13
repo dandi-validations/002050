@@ -1,0 +1,68 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 05:58:50,918 [    INFO] Validating 39 files
+2026-12-13 05:59:03,549 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:59:04,088 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:59:04,725 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:59:04,726 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:59:04,883 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:59:05,394 [    INFO] [1/39] sub-KA-1-00/sub-KA-1-00_ses-20251216_behavior+ophys.nwb: OK
+2026-12-13 05:59:05,594 [    INFO] [2/39] sub-KA-1-00/sub-KA-1-00_ses-20260108_behavior+ophys.nwb: OK
+2026-12-13 05:59:05,825 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:59:05,835 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:59:05,899 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:59:06,217 [    INFO] [3/39] sub-IS-2-1L/sub-IS-2-1L_ses-20250408_behavior+ophys.nwb: OK
+2026-12-13 05:59:06,318 [    INFO] [4/39] sub-IS-2-1L/sub-IS-2-1L_ses-20251120_behavior+ophys.nwb: OK
+2026-12-13 05:59:06,776 [    INFO] [5/39] sub-IS-2-1L/sub-IS-2-1L_ses-20250310_behavior+ophys.nwb: OK
+2026-12-13 05:59:07,203 [    INFO] [6/39] sub-IS-2-1L/sub-IS-2-1L_ses-20250402_behavior+ophys.nwb: OK
+2026-12-13 05:59:07,405 [    INFO] [7/39] sub-IS-2-1L/sub-IS-2-1L_ses-20250505_behavior+ophys.nwb: OK
+2026-12-13 05:59:07,662 [    INFO] [8/39] sub-IS-2-1L/sub-IS-2-1L_ses-20250311_behavior+ophys.nwb: OK
+2026-12-13 05:59:09,794 [    INFO] [9/39] sub-IS-2-1L/sub-IS-2-1L_ses-20250409_behavior+ophys.nwb: OK
+2026-12-13 05:59:10,040 [    INFO] [10/39] sub-IS-2-1L/sub-IS-2-1L_ses-20250404_behavior+ophys.nwb: OK
+2026-12-13 05:59:10,703 [    INFO] [11/39] sub-IS-2-1L/sub-IS-2-1L_ses-20250313_behavior+ophys.nwb: OK
+2026-12-13 05:59:10,745 [    INFO] [12/39] sub-IS-2-1L/sub-IS-2-1L_ses-20250326_behavior+ophys.nwb: OK
+2026-12-13 05:59:10,808 [    INFO] [13/39] sub-IS-2-1L/sub-IS-2-1L_ses-20250320_behavior+ophys.nwb: OK
+2026-12-13 05:59:11,581 [    INFO] [14/39] sub-IS-2-1L/sub-IS-2-1L_ses-20250528_behavior+ophys.nwb: OK
+2026-12-13 05:59:12,442 [    INFO] [15/39] sub-IS-2-1L/sub-IS-2-1L_ses-20250312_behavior+ophys.nwb: OK
+2026-12-13 05:59:12,751 [    INFO] [16/39] sub-IS-2-1L/sub-IS-2-1L_ses-20250530_behavior+ophys.nwb: OK
+2026-12-13 05:59:14,429 [    INFO] [17/39] sub-IS-3-1R/sub-IS-3-1R_ses-20241223_behavior+ophys.nwb: OK
+2026-12-13 05:59:14,679 [    INFO] [18/39] sub-IS-3-1R/sub-IS-3-1R_ses-20241224_behavior+ophys.nwb: OK
+2026-12-13 05:59:15,371 [    INFO] [19/39] sub-KA-2-00/sub-KA-2-00_ses-20260108_behavior+ophys.nwb: OK
+2026-12-13 05:59:15,378 [    INFO] [20/39] sub-KA-2-00/sub-KA-2-00_ses-20260114_behavior+ophys.nwb: OK
+2026-12-13 05:59:15,579 [    INFO] [21/39] sub-KO-6-00/sub-KO-6-00_ses-20260325_behavior+ophys.nwb: OK
+2026-12-13 05:59:15,687 [    INFO] [22/39] sub-KA-2-00/sub-KA-2-00_ses-20260113_behavior+ophys.nwb: OK
+2026-12-13 05:59:16,434 [    INFO] [23/39] sub-KO-6-00/sub-KO-6-00_ses-20260330_behavior+ophys.nwb: OK
+2026-12-13 05:59:17,533 [    INFO] [24/39] sub-KO-6-00/sub-KO-6-00_ses-20260323_behavior+ophys.nwb: OK
+2026-12-13 05:59:18,743 [    INFO] [25/39] sub-KO-6-00/sub-KO-6-00_ses-20260312_behavior+ophys.nwb: OK
+2026-12-13 05:59:18,851 [    INFO] [26/39] sub-JP-2-1L/sub-JP-2-1L_ses-20250922_behavior+ophys.nwb: OK
+2026-12-13 05:59:19,978 [    INFO] [27/39] sub-JP-2-1L/sub-JP-2-1L_ses-20250826_behavior+ophys.nwb: OK
+2026-12-13 05:59:20,412 [    INFO] [28/39] sub-JP-2-1L/sub-JP-2-1L_ses-20250819_behavior+ophys.nwb: OK
+2026-12-13 05:59:20,665 [    INFO] [29/39] sub-JP-2-1L/sub-JP-2-1L_ses-20250917_behavior+ophys.nwb: OK
+2026-12-13 05:59:20,941 [    INFO] [30/39] sub-JP-2-1L/sub-JP-2-1L_ses-20250916_behavior+ophys.nwb: OK
+2026-12-13 05:59:21,149 [    INFO] [31/39] sub-JP-2-1L/sub-JP-2-1L_ses-20250919_behavior+ophys.nwb: OK
+2026-12-13 05:59:21,883 [    INFO] [32/39] sub-KO-5-1L/sub-KO-5-1L_ses-20260313_behavior+ophys.nwb: OK
+2026-12-13 05:59:23,001 [    INFO] [33/39] sub-KO-5-1L/sub-KO-5-1L_ses-20260305_behavior+ophys.nwb: OK
+2026-12-13 05:59:23,354 [    INFO] [34/39] sub-KO-5-1L/sub-KO-5-1L_ses-20260330_behavior+ophys.nwb: OK
+2026-12-13 05:59:24,347 [    INFO] [35/39] sub-KO-5-1L/sub-KO-5-1L_ses-20260406_behavior+ophys.nwb: OK
+2026-12-13 05:59:24,391 [    INFO] [36/39] sub-KO-5-1L/sub-KO-5-1L_ses-20260324_behavior+ophys.nwb: OK
+2026-12-13 05:59:25,135 [    INFO] [37/39] sub-KO-5-1L/sub-KO-5-1L_ses-20260427_behavior+ophys.nwb: OK
+2026-12-13 05:59:25,214 [    INFO] [38/39] sub-KO-5-1L/sub-KO-5-1L_ses-20260306_behavior+ophys.nwb: OK
+2026-12-13 05:59:25,748 [    INFO] [39/39] sub-KO-5-1L/sub-KO-5-1L_ses-20260312_behavior+ophys.nwb: OK
+2026-12-13 05:59:26,932 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 39
+By severity:
+  INFO: 39
+By validator:
+  dandi: 39
+By standard:
+  DANDI-LAYOUT: 39
+2026-12-13 05:59:26,932 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.58.48Z-4108.log
+2026-12-13 05:59:27,693 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.59.27Z-14291.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
