@@ -1,0 +1,55 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Bandi, Akhil (2026) Shared and task-specific choice codes coexist across
+  cortical populations (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002050/draft
+contributor:
+- affiliation: []
+  email: acbandi@andrew.cmu.edu
+  includeInCitation: true
+  name: Bandi, Akhil
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+dateCreated: '2026-11-05T13:25:34.638432+00:00'
+description: Two-photon calcium imaging of mouse parietal cortex during performance
+  of multiple decision-making tasks in the same session (visual, audio, multisensory).
+  39  imaging sessions (GCaMP6s, CaMKII-tTA x GCaMP6s mice, 7 mice) from posterior
+  parietal cortex at 150–350 µm depth, imaged at 15.1 Hz while mice ran through a
+  virtual-reality T-maze. In blocks of trials, mice turned left or right according
+  to a visual cue (Gabor patch at 0° or 90°), an auditory cue (sound from the left
+  or right speaker), or both cues together (congruent). Each NWB file holds suite2p
+  ROIs, raw and neuropil fluorescence, dF/F and deconvolved activity, per-frame VR
+  position, velocity and view angle, a trial table with cue, choice, outcome and context,
+  and context blocks as epochs. Raw imaging movies are not included.
+ethicsApproval: []
+id: DANDI:002050/draft
+identifier: DANDI:002050
+keywords:
+- 'two-photon calcium imaging; '
+- 'GCaMP6s '
+- posterior parietal cortex
+- virtual reality
+- T-maze
+- visual discrimination
+- auditory discrimination
+- multisensory
+- context-dependent decision making
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/002050/versions/draft/assets/
+name: Shared and task-specific choice codes coexist across cortical populations
+relatedResource: []
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.7.0
+url: https://dandiarchive.org/dandiset/002050/draft
+version: draft
+wasGeneratedBy: []
